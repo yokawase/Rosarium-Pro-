@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "Rosarium",
+    "slug": "rosarium-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FDFBF7"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.rosarium.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "バラの記録写真を撮影するためにカメラを使用します。",
+        "NSPhotoLibraryUsageDescription": "記録に添付する写真を選択するためにフォトライブラリにアクセスします。"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FDFBF7"
+      },
+      "package": "com.rosarium.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.INTERNET"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "バラの記録写真を撮影するためにカメラを使用します。"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "記録に添付する写真を選択するためにフォトライブラリにアクセスします。"
+        }
+      ]
+    ]
+  }
+}

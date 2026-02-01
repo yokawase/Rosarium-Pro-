@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Rosarium AI Beta1",
+  "description": "Advanced rose gardening platform with AI disease diagnosis, multi-angle camera guidance, and global metadata tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
